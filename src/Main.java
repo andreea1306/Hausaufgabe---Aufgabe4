@@ -6,5 +6,7 @@ public class Main {
 
         System.out.println("1. Billigste Tastatur: " + BilligsteTastatur.findeBilligste(tastaturen));
         System.out.println("2. Teuerster Gegenstand: " + TeuersterGegenstand.findeTeuersten(tastaturen, usbLaufwerke));
+        System.out.println("3. Teuerstes USB-Laufwerk, das Markus kaufen kann: " + TeuerstesUsbMitBudget.findeTeuerstesUsb(usbLaufwerke, budget));
+        System.out.println("4. Maximal ausgegebener Betrag: " + MaximalAusgegeben.berechneMaxSumme(tastaturen, usbLaufwerke, budget));
     }
 }
